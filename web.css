@@ -1,0 +1,135 @@
+#Homepage{
+    background-image: url(./portfolio-4.jpg);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    /* text-align: center;
+    margin: 0 auto; */
+    
+
+    
+}
+
+#pip{
+    background-color: rgb(175, 175, 200);
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+
+}
+#zanu{
+    
+    background-image: url(./portfolio-4.jpg);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+
+}
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+
+}
+.text{
+    color: rgb(3, 4, 4);
+    position: absolute;
+    top: 30%;
+    left: 43%;
+}
+.tira{
+    color: rgb(9, 10, 8);
+     position: absolute;
+     top: 37%;
+     left: 43%;
+}
+.button{
+    background-color: blue;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 44%;
+    left: 47%;
+}
+.ttt{
+    position: absolute;
+    top: 130%;
+    left: 30%;
+
+}
+.hhh{
+    position: absolute;
+    top: 138%;
+    left: 30%;
+
+}
+.but{
+    background-color: blue;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 150%;
+    left: 47%;
+
+}
+#www{
+    background-color: rgb(73, 73, 207);
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+
+}
+.ccc{
+    position: absolute;
+    top: 180%;
+    left: 49%;
+
+}
+.zzz{
+    position: absolute;
+    top: 185%;
+    left: 45%;
+
+}
+.zan{
+    position: absolute;
+    top: 275%;
+    left: 45%;
+
+
+}
+.zon{
+    position: absolute;
+    top: 282%;
+    left: 46%;
+
+}
+.zin{
+     background-color: blue;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 290%;
+    left: 47%;
+}
+
+.bin{
+    display: grid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+     position: absolute;
+    top: 190%;
+    left: 40%;
+   
+
+}
+
